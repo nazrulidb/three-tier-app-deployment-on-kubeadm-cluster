@@ -56,7 +56,7 @@ jobs:
 
       - name: Deploy application
         run: |
-          kubectl apply -f -k ./k8s \
+          kubectl apply -k ./k8s \
                -n "$NAMESPACE"
 
       - name: Wait for deployment
