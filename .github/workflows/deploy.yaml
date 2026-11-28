@@ -23,7 +23,7 @@ jobs:
 
     env:
       NAMESPACE: devops-platform
-      DEPLOYMENT: myapp
+      DEPLOYMENT: devops-service
 
     steps:
       - name: Checkout repository
