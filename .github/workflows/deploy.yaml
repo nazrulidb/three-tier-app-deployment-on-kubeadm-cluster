@@ -22,7 +22,7 @@ jobs:
     environment: production
 
     env:
-      NAMESPACE: production
+      NAMESPACE: devops-platform
       DEPLOYMENT: myapp
 
     steps:
@@ -56,8 +56,8 @@ jobs:
 
       - name: Deploy application
         run: |
-          kubectl apply -f /home/sanzida732/k8s/ \
-            -n "$NAMESPACE"
+          kubectl apply -f /home/sanzida732/k8s \
+               -n "$NAMESPACE"
 
       - name: Wait for deployment
         run: |
